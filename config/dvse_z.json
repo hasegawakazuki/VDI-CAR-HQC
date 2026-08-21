@@ -1,0 +1,10 @@
+{
+  "product": "DVSE-Z (Z-type distribution vibratory screening equipment)",
+  "groups": {
+    "leg":           {"label": "Leg",           "constraint": "semi_flexible", "slant_min": 8,  "slant_max": 15},
+    "side_panel":    {"label": "Side panel",    "constraint": "free",          "slant_min": 5,  "slant_max": 12},
+    "dust_cover":    {"label": "Dust cover",    "constraint": "free",          "slant_min": 3,  "slant_max": 8},
+    "discharge":     {"label": "Discharge",     "constraint": "rigid"},
+    "motor_housing": {"label": "Motor housing", "constraint": "exhausted"}
+  }
+}
